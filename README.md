@@ -7,19 +7,19 @@ Users can view today’s APOD, select different dates, zoom into images, and han
 
 ##  Screenshots
 ### Landing Screen
-![Landing](Screenshots/Landing Page.png)
+![Landing](Screenshots/landing.png)
 
 ### APOD Home Screen
-![Home](Screenshots/Home Page.png)
+![Home](Screenshots/HomePage.png)
 
 ### Date Selection
-![Date Picker](Screenshots/Date Selector.png)
+![Date Picker](Screenshots/Date-Selector.png)
 
 ### APOD from NASA
-![APOD NASA](Screenshots/APOD result.png)
+![APOD NASA](Screenshots/APOD-result.png)
 
 ### Image Detail View (Zoom)
-![Image Detail](Screenshots/Image fullscreen.png)
+![Image Detail](Screenshots/Image-fullscreen.png)
 
 ---
 
