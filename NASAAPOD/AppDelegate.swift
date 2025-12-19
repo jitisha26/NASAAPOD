@@ -2,7 +2,7 @@
 //  AppDelegate.swift
 //  NASAAPOD
 //
-//  Created by Prerna Arya on 18/12/25.
+//  Created by Jitisha Azad on 18/12/25.
 //
 
 import UIKit

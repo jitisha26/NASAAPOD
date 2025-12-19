@@ -1,0 +1,11 @@
+# Ignore secrets
+Info.plist
+
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+
+# macOS
+.DS_Store
+
